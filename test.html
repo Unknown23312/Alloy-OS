@@ -1,10 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alloy OS</title>
-  <link href="https://https://googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
   <script type="importmap">
     {
       "imports": {
@@ -13,34 +10,35 @@
     }
   </script>
   <script type="module">
-    import '@material/web/button/filled-button.js';
-    import '@material/web/button/outlined-button.js';
+    import '@material/web/all.js';
+    import {styles as typescaleStyles} from '@material/web/typography/md-typescale-styles.js';
+
+    document.adoptedStyleSheets.push(typescaleStyles.styleSheet);
   </script>
-  <style>
-    body {
-      font-family: 'Roboto', sans-serif;
-      background-color: #141218;
-      color: #e6e0e9;
-      padding: 2rem;
-    }
-    .actions {
-      display: flex;
-      gap: 12px;
-      margin-top: 1.5rem;
-    }
-    :root {
-      --md-sys-color-primary: #d0bcff;
-      --md-sys-color-on-primary: #381e72;
-      --md-sys-color-outline: #938f99;
-    }
-  </style>
 </head>
 <body>
-  <h1>Alloy OS</h1>
-  <p>Lightweight, fast, and clean.</p>
-  <div class="actions">
-    <md-filled-button href="#download">Download ISO</md-filled-button>
-    <md-outlined-button href="https://github.com/unknown23312/Alloy-OS">GitHub</md-outlined-button>
-  </div>
+  <h1 class="md-typescale-display-medium">Hello Material!</h1>
+  <form>
+    <p class="md-typescale-body-medium">Check out these controls in a form!</p>
+    <md-checkbox></md-checkbox>
+    <div>
+      <md-radio name="group"></md-radio>
+      <md-radio name="group"></md-radio>
+      <md-radio name="group"></md-radio>
+    </div>
+
+    <md-outlined-text-field label="Favorite color" value="Purple"></md-outlined-text-field>
+
+    <md-outlined-button type="reset">Reset</md-outlined-button>
+  </form>
+  <style>
+    form {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 16px;
+    }
+  </style>
 </body>
+
 </html>

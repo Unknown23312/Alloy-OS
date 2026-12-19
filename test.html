@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link href="https://googleapis.com" rel="stylesheet">
+  <script type="importmap">
+    {
+      "imports": {
+        "@material/web/": "https://esm.run"
+      }
+    }
+  </script>
+  <script type="module">
+    import '@material/web/button/filled-button.js';
+    import '@material/web/button/outlined-button.js';
+  </script>
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #141218;
+      color: #e6e0e9;
+      padding: 2rem;
+    }
+    /* Customize Material 3 theme colors via CSS variables */
+    :root {
+      --md-sys-color-primary: #d0bcff;
+      --md-sys-color-on-primary: #381e72;
+    }
+  </style>
+</head>
+<body>
+  <h1>Alloy OS</h1>
+  <p>Lightweight, fast, and clean.</p>
+  <md-filled-button href="#download">Download ISO</md-filled-button>
+  <md-outlined-button href="https://github.com">GitHub</md-outlined-button>
+</body>
+</html>

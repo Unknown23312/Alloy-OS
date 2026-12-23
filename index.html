@@ -127,26 +127,22 @@
       gap: 16px;
     }
 
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 1.25rem;
-      font-weight: 600;
-      letter-spacing: -0.01em;
-    }
+   .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Google Sans', 'Roboto Flex', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
 
-    .brand-icon {
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
-      background: var(--md-sys-color-primary-container);
-      color: var(--md-sys-color-on-primary-container);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 20px;
-    }
+.brand-icon img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  display: block;
+}
 
     .nav-group {
       display: flex;
@@ -501,9 +497,13 @@
 </head>
 <body>
   <header>
-    <div class="container top-app-bar">
-      
-       <span>Alloy OS</span>
+   <div class="container top-app-bar">
+  <a href="#" class="brand">
+    <span class="brand-icon">
+      <img src="/icon-512.png" alt="Alloy OS logo" />
+    </span>
+    <span>Alloy OS</span>
+  </a>
       <div class="nav-group">
         <nav class="nav-links">
           <a href="#features" class="nav-link">Features</a>
